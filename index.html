@@ -94,14 +94,14 @@
               <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
             </svg>
           </button>
-          <div class="fb-header-icon" aria-hidden="true">
+          <div class="fb-header-icon" id="headerIcon" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="#FFFFFF">
               <path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/>
             </svg>
           </div>
           <div>
-            <h1 class="page-title">Facebook</h1>
-            <p class="page-subtitle">Gerencie, crie e agende publicações para o Facebook da RSS3.</p>
+            <h1 class="page-title" id="headerTitle">Facebook</h1>
+            <p class="page-subtitle" id="headerSubtitle">Gerencie, crie e agende publicações para o Facebook da RSS3.</p>
           </div>
         </div>
 
@@ -126,8 +126,8 @@
         </div>
       </header>
 
-      <!-- Main Grid -->
-      <main class="content-area">
+      <!-- Main Grid (Facebook) -->
+      <main class="content-area page-view" id="view-facebook">
         <div class="top-grid">
           <!-- Card: Criar publicação -->
           <section class="card creator-card" aria-labelledby="creator-title">
@@ -358,6 +358,59 @@
               Nenhuma publicação encontrada para os filtros selecionados.
             </div>
           </div>
+        </section>
+      </main>
+
+      <!-- Other Pages -->
+      <main class="content-area page-view hidden" id="view-dashboard">
+        <section class="card">
+          <div class="card-header">
+            <div class="card-title-group">
+              <h2>Visão Geral — MAYCON RSS3</h2>
+            </div>
+          </div>
+          <p style="color: var(--text-secondary); font-size: 0.92rem;">
+            Resumo consolidado das redes sociais da RSS3 Soluções Industriais. Utilize o menu lateral para acessar o gerenciamento de publicações do Facebook.
+          </p>
+        </section>
+      </main>
+
+      <main class="content-area page-view hidden" id="view-instagram">
+        <section class="card">
+          <div class="card-header">
+            <div class="card-title-group">
+              <h2>Instagram — RSS3</h2>
+            </div>
+          </div>
+          <p style="color: var(--text-secondary); font-size: 0.92rem;">
+            Gerencie, crie e agende publicações para o Instagram da RSS3.
+          </p>
+        </section>
+      </main>
+
+      <main class="content-area page-view hidden" id="view-linkedin">
+        <section class="card">
+          <div class="card-header">
+            <div class="card-title-group">
+              <h2>LinkedIn — RSS3</h2>
+            </div>
+          </div>
+          <p style="color: var(--text-secondary); font-size: 0.92rem;">
+            Gerencie, crie e agende publicações para o LinkedIn da RSS3.
+          </p>
+        </section>
+      </main>
+
+      <main class="content-area page-view hidden" id="view-configuracoes">
+        <section class="card">
+          <div class="card-header">
+            <div class="card-title-group">
+              <h2>Configurações</h2>
+            </div>
+          </div>
+          <p style="color: var(--text-secondary); font-size: 0.92rem;">
+            Preferências da conta, notificações e integrações do sistema MAYCON – RSS3 Comunicação.
+          </p>
         </section>
       </main>
     </div>
