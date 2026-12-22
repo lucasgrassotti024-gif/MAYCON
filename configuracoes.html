@@ -8,6 +8,57 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
+  <style>
+    .settings-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+    .settings-form {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .settings-input {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid var(--border-color);
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 0.88rem;
+      color: var(--text-primary);
+      outline: none;
+    }
+    .settings-input:focus {
+      border-color: var(--fb-blue);
+    }
+    .setting-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 0;
+      border-bottom: 1px solid #f1f5f9;
+    }
+    .setting-row:last-child {
+      border-bottom: none;
+    }
+    .setting-info strong {
+      display: block;
+      font-size: 0.88rem;
+      color: var(--text-primary);
+    }
+    .setting-info span {
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+    }
+    @media (max-width: 960px) {
+      .settings-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
 </head>
 <body>
   <div class="app-shell">
@@ -103,18 +154,112 @@
       </header>
 
       <main class="content-area">
-        <section class="card">
-          <div class="card-header">
-            <div class="card-title-group">
-              <h2>Configurações</h2>
+        <div class="settings-grid">
+          <section class="card">
+            <div class="card-header">
+              <div class="card-title-group">
+                <h2>Perfil da conta</h2>
+              </div>
             </div>
-          </div>
-          <p style="color: var(--text-secondary); font-size: 0.92rem;">
-            Preferências da conta, notificações e integrações do sistema MAYCON – RSS3 Comunicação.
-          </p>
-        </section>
+            <form class="settings-form" id="profileForm">
+              <div>
+                <label class="field-label" for="cfgName">Nome completo</label>
+                <input class="settings-input" id="cfgName" type="text" value="Lucas Grassotti" />
+              </div>
+              <div>
+                <label class="field-label" for="cfgEmail">E-mail corporativo</label>
+                <input class="settings-input" id="cfgEmail" type="email" value="lucas@rss3.com.br" />
+              </div>
+              <div>
+                <label class="field-label" for="cfgCompany">Empresa</label>
+                <input class="settings-input" id="cfgCompany" type="text" value="RSS3 Soluções Industriais" />
+              </div>
+              <div style="margin-top: 6px;">
+                <button type="submit" class="btn btn-primary">Salvar alterações</button>
+              </div>
+            </form>
+          </section>
+
+          <section class="card">
+            <div class="card-header">
+              <div class="card-title-group">
+                <h2>Contas conectadas</h2>
+              </div>
+            </div>
+            <div class="setting-row">
+              <div class="setting-info">
+                <strong>Instagram</strong>
+                <span>@rss3_solucoesindustriais</span>
+              </div>
+              <span class="status-badge status-publicada">Conectado</span>
+            </div>
+            <div class="setting-row">
+              <div class="setting-info">
+                <strong>LinkedIn</strong>
+                <span>RSS3 Soluções Industriais</span>
+              </div>
+              <span class="status-badge status-publicada">Conectado</span>
+            </div>
+            <div class="setting-row">
+              <div class="setting-info">
+                <strong>Facebook</strong>
+                <span>RSS3 Soluções Industriais</span>
+              </div>
+              <span class="status-badge status-publicada">Conectado</span>
+            </div>
+          </section>
+
+          <section class="card" style="grid-column: 1 / -1;">
+            <div class="card-header">
+              <div class="card-title-group">
+                <h2>Notificações e preferências</h2>
+              </div>
+            </div>
+            <div class="setting-row">
+              <div class="setting-info">
+                <strong>Lembrete de publicações agendadas</strong>
+                <span>Receber alerta 30 minutos antes do horário programado.</span>
+              </div>
+              <label class="switch">
+                <input type="checkbox" checked />
+                <span class="slider"></span>
+              </label>
+            </div>
+            <div class="setting-row">
+              <div class="setting-info">
+                <strong>Aprovações pendentes</strong>
+                <span>Notificar quando houver conteúdo em análise aguardando liberação.</span>
+              </div>
+              <label class="switch">
+                <input type="checkbox" checked />
+                <span class="slider"></span>
+              </label>
+            </div>
+            <div class="setting-row">
+              <div class="setting-info">
+                <strong>Resumo semanal do Maycon IA</strong>
+                <span>Receber insights automáticos toda segunda-feira.</span>
+              </div>
+              <label class="switch">
+                <input type="checkbox" checked />
+                <span class="slider"></span>
+              </label>
+            </div>
+          </section>
+        </div>
       </main>
     </div>
   </div>
+
+  <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
+  <script>
+    document.getElementById('profileForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      const toast = document.getElementById('toast');
+      toast.textContent = 'Configurações salvas com sucesso!';
+      toast.classList.remove('hidden');
+      setTimeout(() => toast.classList.add('hidden'), 3000);
+    });
+  </script>
 </body>
 </html>
