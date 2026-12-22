@@ -364,9 +364,10 @@
 
   const pageMeta = {
     dashboard: {
-      title: 'Dashboard',
+      title: 'Bom dia, Lucas!',
       subtitle: 'Aqui está o resumo da comunicação da RSS3.',
       color: '#0f2544',
+      hideIcon: true,
     },
     instagram: {
       title: 'Instagram',
@@ -404,8 +405,16 @@
     headerTitle.textContent = pageMeta[page].title;
     headerSubtitle.textContent = pageMeta[page].subtitle;
     headerIcon.style.background = pageMeta[page].color;
+    headerIcon.classList.toggle('hidden', Boolean(pageMeta[page].hideIcon));
     sidebar.classList.remove('open');
   }
+
+  document.querySelectorAll('.dash-link[data-goto]').forEach((link) => {
+    link.addEventListener('click', (e) => {
+      e.preventDefault();
+      navigateTo(link.dataset.goto);
+    });
+  });
 
   navItems.forEach((item) => {
     item.addEventListener('click', (e) => {

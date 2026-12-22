@@ -361,18 +361,258 @@
         </section>
       </main>
 
-      <!-- Other Pages -->
+      <!-- Dashboard Page -->
       <main class="content-area page-view hidden" id="view-dashboard">
-        <section class="card">
-          <div class="card-header">
-            <div class="card-title-group">
-              <h2>Visão Geral — MAYCON RSS3</h2>
+        <!-- KPIs -->
+        <section class="kpi-grid" aria-label="Indicadores principais">
+          <div class="card kpi-card">
+            <div class="kpi-icon kpi-blue">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </div>
+            <div class="kpi-body">
+              <span class="kpi-label">Publicações</span>
+              <div class="kpi-value-row">
+                <strong class="kpi-value">48</strong>
+                <span class="kpi-trend">↑ +14%</span>
+              </div>
+              <span class="kpi-sub">Nos últimos 30 dias</span>
             </div>
           </div>
-          <p style="color: var(--text-secondary); font-size: 0.92rem;">
-            Resumo consolidado das redes sociais da RSS3 Soluções Industriais. Utilize o menu lateral para acessar o gerenciamento de publicações do Facebook.
-          </p>
+
+          <div class="card kpi-card">
+            <div class="kpi-icon kpi-blue">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <div class="kpi-body">
+              <span class="kpi-label">Alcance</span>
+              <div class="kpi-value-row">
+                <strong class="kpi-value">24,8 mil</strong>
+                <span class="kpi-trend">↑ +22%</span>
+              </div>
+              <span class="kpi-sub">Nos últimos 30 dias</span>
+            </div>
+          </div>
+
+          <div class="card kpi-card">
+            <div class="kpi-icon kpi-red">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </div>
+            <div class="kpi-body">
+              <span class="kpi-label">Engajamento</span>
+              <div class="kpi-value-row">
+                <strong class="kpi-value">3,6 mil</strong>
+                <span class="kpi-trend">↑ +18%</span>
+              </div>
+              <span class="kpi-sub">Curtidas, comentários e compartilhamentos</span>
+            </div>
+          </div>
+
+          <div class="card kpi-card">
+            <div class="kpi-icon kpi-blue">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="8.5" cy="7" r="4"/><line x1="20" y1="8" x2="20" y2="14"/><line x1="23" y1="11" x2="17" y2="11"/></svg>
+            </div>
+            <div class="kpi-body">
+              <span class="kpi-label">Seguidores</span>
+              <div class="kpi-value-row">
+                <strong class="kpi-value">12,4 mil</strong>
+                <span class="kpi-trend">↑ +9%</span>
+              </div>
+              <span class="kpi-sub">Total nas redes</span>
+            </div>
+          </div>
         </section>
+
+        <!-- Dashboard Main Grid -->
+        <div class="dash-main-grid">
+          <div class="dash-left-col">
+            <!-- Charts Row -->
+            <div class="dash-charts-row">
+              <section class="card">
+                <div class="card-header">
+                  <div class="card-title-group">
+                    <h2>Desempenho por período</h2>
+                  </div>
+                  <div class="chart-legend">
+                    <span><i class="dot dot-ig"></i> Instagram</span>
+                    <span><i class="dot dot-li"></i> LinkedIn</span>
+                    <span><i class="dot dot-fb"></i> Facebook</span>
+                  </div>
+                </div>
+                <div class="dash-chart-box">
+                  <svg viewBox="0 0 500 175" class="dash-svg-chart" aria-label="Gráfico de desempenho por período">
+                    <defs>
+                      <linearGradient id="igGrad" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%" stop-color="#e1306c" stop-opacity="0.22"/>
+                        <stop offset="100%" stop-color="#e1306c" stop-opacity="0"/>
+                      </linearGradient>
+                    </defs>
+                    <g stroke="#e2e8f0" stroke-width="1">
+                      <line x1="40" y1="20" x2="485" y2="20"/>
+                      <line x1="40" y1="50" x2="485" y2="50"/>
+                      <line x1="40" y1="80" x2="485" y2="80"/>
+                      <line x1="40" y1="110" x2="485" y2="110"/>
+                      <line x1="40" y1="140" x2="485" y2="140"/>
+                    </g>
+                    <g fill="#64748b" font-size="10">
+                      <text x="6" y="24">10 mil</text>
+                      <text x="10" y="54">8 mil</text>
+                      <text x="10" y="84">6 mil</text>
+                      <text x="10" y="114">4 mil</text>
+                      <text x="10" y="144">2 mil</text>
+                      <text x="26" y="162">0</text>
+                      <text x="45" y="162">15/Nov</text>
+                      <text x="115" y="162">20/Nov</text>
+                      <text x="190" y="162">25/Nov</text>
+                      <text x="265" y="162">30/Nov</text>
+                      <text x="340" y="162">05/Dez</text>
+                      <text x="410" y="162">10/Dez</text>
+                      <text x="455" y="162">15/Dez</text>
+                    </g>
+                    <path d="M45 108 C110 95, 160 85, 210 74 C260 64, 320 55, 380 42 C430 34, 460 28, 485 24 L485 140 L45 140 Z" fill="url(#igGrad)"/>
+                    <path d="M45 108 C110 95, 160 85, 210 74 C260 64, 320 55, 380 42 C430 34, 460 28, 485 24" fill="none" stroke="#e1306c" stroke-width="2.5"/>
+                    <path d="M45 122 C110 116, 160 108, 210 102 C260 95, 320 88, 380 80 C430 74, 460 70, 485 66" fill="none" stroke="#0a66c2" stroke-width="2.5"/>
+                    <path d="M45 130 C110 126, 160 122, 210 116 C260 112, 320 106, 380 100 C430 96, 460 92, 485 88" fill="none" stroke="#1877f2" stroke-width="2.5"/>
+                  </svg>
+                </div>
+              </section>
+
+              <section class="card">
+                <div class="card-header">
+                  <div class="card-title-group">
+                    <h2>Desempenho por plataforma</h2>
+                  </div>
+                </div>
+                <div class="platform-list">
+                  <div class="platform-row">
+                    <div class="plat-badge plat-ig">IG</div>
+                    <div class="plat-info">
+                      <strong>Instagram</strong>
+                      <span>10,8 mil de alcance</span>
+                    </div>
+                    <span class="kpi-trend">↑ +24%</span>
+                  </div>
+                  <div class="platform-row">
+                    <div class="plat-badge plat-li">in</div>
+                    <div class="plat-info">
+                      <strong>LinkedIn</strong>
+                      <span>8,1 mil de alcance</span>
+                    </div>
+                    <span class="kpi-trend">↑ +17%</span>
+                  </div>
+                  <div class="platform-row">
+                    <div class="plat-badge plat-fb">f</div>
+                    <div class="plat-info">
+                      <strong>Facebook</strong>
+                      <span>5,9 mil de alcance</span>
+                    </div>
+                    <span class="kpi-trend">↑ +12%</span>
+                  </div>
+                </div>
+              </section>
+            </div>
+
+            <!-- Lists Row -->
+            <div class="dash-lists-row">
+              <section class="card">
+                <div class="card-header">
+                  <div class="card-title-group">
+                    <h2>Próximas publicações</h2>
+                  </div>
+                  <a href="#facebook" class="dash-link" data-goto="facebook">Ver todas →</a>
+                </div>
+                <div class="dash-post-list">
+                  <div class="dash-post-item">
+                    <div class="dash-post-thumb">RSS3</div>
+                    <div class="dash-post-info">
+                      <strong>Segurança e qualidade em campo</strong>
+                      <span>20/Dez às 10:00</span>
+                    </div>
+                    <span class="status-badge status-agendada">Agendado</span>
+                  </div>
+                  <div class="dash-post-item">
+                    <div class="dash-post-thumb">RSS3</div>
+                    <div class="dash-post-info">
+                      <strong>Avanço de obra – Manutenção industrial</strong>
+                      <span>21/Dez às 14:00</span>
+                    </div>
+                    <span class="status-badge status-agendada">Agendado</span>
+                  </div>
+                  <div class="dash-post-item">
+                    <div class="dash-post-thumb">RSS3</div>
+                    <div class="dash-post-info">
+                      <strong>Nosso time em ação</strong>
+                      <span>22/Dez às 09:00</span>
+                    </div>
+                    <span class="status-badge status-agendada">Agendado</span>
+                  </div>
+                </div>
+              </section>
+
+              <section class="card">
+                <div class="card-header">
+                  <div class="card-title-group">
+                    <h2>Últimas publicações</h2>
+                  </div>
+                  <a href="#facebook" class="dash-link" data-goto="facebook">Ver histórico →</a>
+                </div>
+                <div class="dash-post-list">
+                  <div class="dash-post-item">
+                    <div class="dash-post-thumb">RSS3</div>
+                    <div class="dash-post-info">
+                      <strong>Manutenção programada</strong>
+                      <span>15/Dez</span>
+                    </div>
+                    <span class="status-badge status-publicada">Publicado</span>
+                  </div>
+                  <div class="dash-post-item">
+                    <div class="dash-post-thumb">RSS3</div>
+                    <div class="dash-post-info">
+                      <strong>Equipe RSS3</strong>
+                      <span>12/Dez</span>
+                    </div>
+                    <span class="status-badge status-publicada">Publicado</span>
+                  </div>
+                  <div class="dash-post-item">
+                    <div class="dash-post-thumb">RSS3</div>
+                    <div class="dash-post-info">
+                      <strong>Excelência operacional</strong>
+                      <span>10/Dez</span>
+                    </div>
+                    <span class="status-badge status-publicada">Publicado</span>
+                  </div>
+                </div>
+              </section>
+            </div>
+          </div>
+
+          <!-- Right Column: Maycon IA -->
+          <aside class="card maycon-card">
+            <div class="maycon-header">
+              <div class="maycon-avatar">IA</div>
+              <div>
+                <div class="maycon-title-row">
+                  <h2>Maycon</h2>
+                  <span class="ia-pill">IA</span>
+                </div>
+                <span class="maycon-sub">Seu agente de comunicação</span>
+              </div>
+            </div>
+
+            <div class="insights-box">
+              <h3>✨ Insights da semana</h3>
+              <ul>
+                <li>O Instagram teve o maior crescimento de alcance (+24%).</li>
+                <li>2 publicações estão aguardando aprovação.</li>
+                <li>Há 3 conteúdos agendados para os próximos 7 dias.</li>
+              </ul>
+            </div>
+
+            <div class="suggestion-box">
+              <h3>💡 Sugestão</h3>
+              <p>Publicar um conteúdo sobre segurança operacional pode aumentar o engajamento nesta semana.</p>
+            </div>
+          </aside>
+        </div>
       </main>
 
       <main class="content-area page-view hidden" id="view-instagram">
